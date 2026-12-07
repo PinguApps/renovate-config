@@ -12,6 +12,6 @@
   },
   "author": "PinguApps",
   "devDependencies": {
-    "renovate": "45.12.1"
+    "renovate": "45.14.1"
   }
 }

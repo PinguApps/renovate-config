@@ -11,6 +11,22 @@
   "prHourlyLimit": 0,
   "packageRules": [
     {
+      "description": "Update the Blazor sitemap server and abstractions packages together.",
+      "matchDatasources": [
+        "nuget"
+      ],
+      "matchPackageNames": [
+        "PinguApps.BlazorSitemap",
+        "PinguApps.BlazorSitemap.Abstractions"
+      ],
+      "groupName": "Blazor sitemap",
+      "groupSlug": "blazor-sitemap",
+      "minimumGroupSize": 2,
+      "separateMajorMinor": false,
+      "separateMinorPatch": false,
+      "separateMultipleMajor": false
+    },
+    {
       "description": "Allow Docker digest pinning without release timestamps",
       "matchDatasources": ["docker"],
       "matchUpdateTypes": ["pinDigest"],
